@@ -15,11 +15,11 @@ Key facts:
 
 ## Pages
 
-- [Home](https://WEBSITE_DOMAIN/): what FeatherMark is, its features, and common questions
-- [Download](https://WEBSITE_DOMAIN/download/): system requirements and where releases are published
-- [Privacy](https://WEBSITE_DOMAIN/privacy/): exactly what the sync server can and can't see, account deletion, services used
-- [Self-hosting](https://WEBSITE_DOMAIN/self-hosting/): run your own sync server and connect the app
-- [Pricing](https://WEBSITE_DOMAIN/pricing.md): prices in plain text
+- [Home](https://feathermark.app/): what FeatherMark is, its features, and common questions
+- [Download](https://feathermark.app/download/): system requirements and where releases are published
+- [Privacy](https://feathermark.app/privacy/): exactly what the sync server can and can't see, account deletion, services used
+- [Self-hosting](https://feathermark.app/self-hosting/): run your own sync server and connect the app
+- [Pricing](https://feathermark.app/pricing.md): prices in plain text
 
 ## Source code
 

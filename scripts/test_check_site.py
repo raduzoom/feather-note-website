@@ -109,7 +109,7 @@ class CheckSiteTests(unittest.TestCase):
         self.assertCaught("og:image")
 
     def test_sitemap_misses_a_page(self):
-        self.plant("sitemap.xml", "<loc>https://WEBSITE_DOMAIN/self-hosting/</loc>", "<loc>https://WEBSITE_DOMAIN/elsewhere/</loc>")
+        self.plant("sitemap.xml", "<loc>https://feathermark.app/self-hosting/</loc>", "<loc>https://feathermark.app/elsewhere/</loc>")
         self.assertCaught("sitemap")
 
     def test_404_must_not_be_indexed(self):
@@ -144,8 +144,12 @@ class CheckSiteTests(unittest.TestCase):
         self.assertCaught("description")
 
     def test_publish_refuses_the_placeholder_domain(self):
+        self.plant("sitemap.xml", "https://feathermark.app/", "https://WEBSITE_DOMAIN/")
         found = check_site.check(self.site, publish=True)
         self.assertTrue(any("WEBSITE_DOMAIN" in f for f in found), found)
+
+    def test_publish_accepts_the_real_site(self):
+        self.assertEqual(check_site.check(self.site, publish=True), [])
 
 
 if __name__ == "__main__":

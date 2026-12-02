@@ -8,7 +8,7 @@ Check it before publishing:
 python3 scripts/check_site.py && python3 scripts/test_check_site.py
 ```
 
-Before going live, replace `WEBSITE_DOMAIN` everywhere in `site/` and run `python3 scripts/check_site.py --publish`.
+The site lives at https://feathermark.app. Before each deploy, run `python3 scripts/check_site.py --publish`.
 
 ## Related repositories
 

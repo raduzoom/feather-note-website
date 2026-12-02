@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://WEBSITE_DOMAIN/sitemap.xml
+Sitemap: https://feathermark.app/sitemap.xml
